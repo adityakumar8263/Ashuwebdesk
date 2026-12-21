@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashu's Webdesk</title>
+    <link rel="stylesheet" href="js/style.css">
+</head>
+<body>
+    <header>
+        <h2>Ashu's Webdesk!</h2>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="Gemini_Generated_Image_vrc2n4vrc2n4vrc2.png" alt="Ashu's profile photo" width="120" height="200" draggable="false">
+        <div class="hero-copy">
+            <h1 id="hero-title">Hi, I'm Ashu</h1>
+            <h4>AKA Aditya Kumar</h4>
+            <p>Video Editor, 2D Animator, Web Developer</p>
+        </div>
+    </section>
+
+    <nav aria-label="Main navigation">
+        <a href="#about">About Me</a>
+        <a href="#projects">Projects</a>
+        <a href="#social">Social</a>
+        <a href="#faqs">FAQs</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-intro">
+                <img class="about-image" src="1797257079749.jpg" alt="Ashu's profile photo" width="120" height="200" draggable="false">
+                <div class="about-copy">
+                    <h3>Aditya Kumar</h3>
+                    <h5>Ashu (As a Creator)</h5>
+                    <p>Freelance video editor, 2D animator, and web developer.</p>
+                </div>
+            </div>
+            <ul>
+                <li>Edit videos in Premiere Pro and After Effects</li>
+                <li>Create 2D animations</li>
+                <li>Create storytime animations</li>
+                <li>Learn Blender and Unity</li>
+                <li>Study for college</li>
+            </ul>
+
+            <div class="education">
+                <h3>Education</h3>
+                <p><strong>Bachelor of Science in Mathematics</strong></p>
+                <p>Mahatma Jyotiba Phule Rohilkhand University, Bareilly, India<br>2025–2028</p>
+            </div>
+
+            <h3>Interests</h3>
+            <ul>
+                <li>Music</li>
+                <li>Digital art and illustration</li>
+                <li>3D modeling and animation</li>
+                <li>Game and web development</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-tabs" role="group" aria-label="Project categories">
+                <button type="button" class="project-tab" data-project="video" aria-pressed="true">Video Editing / Motion Graphics</button>
+                <button type="button" class="project-tab" data-project="art" aria-pressed="false">Art &amp; Animation</button>
+                <button type="button" class="project-tab" data-project="game" aria-pressed="false">Game Development</button>
+                <button type="button" class="project-tab" data-project="web" aria-pressed="false">Web Development</button>
+            </div>
+
+            <div class="project-panel" data-project-panel="video">
+                <h3>Video Editing / Motion Graphics</h3>
+                <div style="width: 100%; max-width: 640px; aspect-ratio: 16 / 9;">
+                    <iframe
+                        src="https://www.youtube.com/embed/ftJ4jFQCUyg"
+                        title="Ashu's video edit on YouTube"
+                        style="width: 100%; height: 100%; border: 0;"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen
+                    ></iframe>
+                </div>
+                <p><a href="https://youtu.be/ftJ4jFQCUyg" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+            </div>
+            <div class="project-panel" data-project-panel="art" hidden>
+                <h3>Art &amp; Animation</h3>
+                <p>Coming soon...</p>
+            </div>
+            <div class="project-panel" data-project-panel="game" hidden>
+                <h3>Game Development</h3>
+                <p>Coming soon...</p>
+            </div>
+            <div class="project-panel" data-project-panel="web" hidden>
+                <h3>Web Development</h3>
+                <p>This website was built with HTML, CSS, and JavaScript.</p>
+            </div>
+        </section>
+
+        <section id="social">
+            <h2>Social</h2>
+            <h3>YouTube: <a href="https://www.youtube.com/@Voyageashu" target="_blank" rel="noopener noreferrer">Ashu Voyage</a></h3>
+            <h3>Instagram: <a href="https://www.instagram.com/voyageash/" target="_blank" rel="noopener noreferrer">@voyageash</a></h3>
+            <h3>Twitter: <a href="https://twitter.com/voyageash" target="_blank" rel="noopener noreferrer">@voyageash</a></h3>
+            <h3>LinkedIn: <a href="https://www.linkedin.com/in/voyageash/" target="_blank" rel="noopener noreferrer">Ashu's LinkedIn</a></h3>
+            <h3>For Editing &amp; Motion Graphics</h3>
+            <p>Instagram: <a href="https://www.instagram.com/whyaadii/" target="_blank" rel="noopener noreferrer">@whyaadii</a></p>
+        </section>
+
+        <section id="faqs">
+            <h2>FAQs</h2>
+            <details>
+                <summary>Which software do you use?</summary>
+                <p>I use Premiere Pro and After Effects for editing, and Blender and Unity for learning and projects.</p>
+            </details>
+            <details>
+                <summary>What are my upcoming plans?</summary>
+                <p>Keep learning, creating, and sharing new projects.</p>
+            </details>
+            <details>
+                <summary>Am I open for commissions?</summary>
+                <p>Contact me to ask about video editing and motion graphics work.</p>
+            </details>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>You can email me at <a href="mailto:your-email@example.com">your-email@example.com</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2023 Ashu's Webdesk. All rights reserved.</p>
+    </footer>
+
+    <script src="js/projects.js"></script>
+</body>
+</html>
