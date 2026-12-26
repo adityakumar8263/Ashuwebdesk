@@ -3,81 +3,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ashu's Webdesk — video editing, animation, and web development portfolio.">
     <title>Ashu's Webdesk</title>
     <link rel="stylesheet" href="./style.css">
+    <script>
+        try {
+            document.documentElement.dataset.theme =
+                localStorage.getItem("ashu-theme") === "dark" ? "dark" : "light";
+        } catch {
+            document.documentElement.dataset.theme = "light";
+        }
+    </script>
 </head>
 <body>
-    <header>
-        <h2>Ashu's Webdesk!</h2>
-    </header>
+    <div class="top-controls">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <span aria-hidden="true">☾</span>
+            <span class="theme-toggle-label">Dark mode</span>
+        </button>
+        <header class="site-header site-shell">
+            <a class="brand" href="#home">Ashu's Webdesk</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="#about">About me</a>
+                <a href="#projects">Projects</a>
+                <a href="#social">Links</a>
+                <a href="#faqs">FAQs</a>
+                <a href="#contact">Contact me</a>
+            </nav>
+        </header>
+    </div>
 
-    <section class="hero" aria-labelledby="hero-title">
-        <img class="hero-image" src="Gemini_Generated_Image_vrc2n4vrc2n4vrc2.png" alt="Ashu's profile photo" width="120" height="200" draggable="false">
-        <div class="hero-copy">
-            <h1 id="hero-title">Hi, I'm Ashu</h1>
-            <h4>AKA Aditya Kumar</h4>
-            <p>Video Editor, 2D Animator </p>
-        </div>
-    </section>
-
-    <nav aria-label="Main navigation">
-        <a href="#about">About Me</a>
-        <a href="#projects">Projects</a>
-        <a href="#social">Social</a>
-        <a href="#faqs">FAQs</a>
-        <a href="#contact">Contact</a>
-    </nav>
-
-    <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <div class="about-intro">
-                <img class="about-image" src="1797257079749.jpg" alt="Ashu's profile photo" width="120" height="200" draggable="false">
-                <div class="about-copy">
-                    <h3>Aditya Kumar</h3>
-                    <h5>Ashu (As a Creator)</h5>
-                    <p>Freelance video editor, 2D animator</p>
+    <main class="site-shell">
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="hero-kicker">Welcome</p>
+                <h1 id="hero-title">Hi, I'm <span>Ashu</span></h1>
+                <p class="hero-name">AKA Aditya Kumar</p>
+                <p class="hero-role">Freelance video editor, 2D animator.</p>
+                <div class="hero-actions">
+                    <a class="button" href="#projects">Visit WEBDESK</a>
                 </div>
             </div>
-            <ul>
-                <li>Edit videos in Premiere Pro and After Effects</li>
-                <li>Create 2D animations</li>
-                <li>Create storytime animations</li>
-                <li>Learn Blender and Unity</li>
-                <li>Study for college</li>
-            </ul>
-
-            <div class="education">
-                <h3>Education</h3>
-                <p><strong>Bachelor of Science in Mathematics</strong></p>
-                <p>Mahatma Jyotiba Phule Rohilkhand University, Bareilly, India<br>2025–2028</p>
+            <div class="hero-photo">
+                <img src="./Gemini_Generated_Image_vrc2n4vrc2n4vrc2.png" alt="Aditya Kumar, also known as Ashu" width="1080" height="1920" draggable="false">
             </div>
-
-            <h3>Interests</h3>
-            <ul>
-                <li>Music</li>
-                <li>Digital art and illustration</li>
-                <li>3D modeling and animation</li>
-                <li>Game and web development</li>
-            </ul>
         </section>
 
-        <section id="projects">
-            <h2>Projects</h2>
+        <section class="content-card" id="about" aria-labelledby="about-title">
+            <div class="section-heading">
+                <h2 id="about-title">About me</h2>
+                
+            </div>
+            <div class="about-grid">
+                <img class="about-photo" src="./1797257079749.jpg" alt="Ashu sitting outdoors" width="1080" height="1920" draggable="false">
+                <div class="about-copy">
+                    <h3>Aditya Kumar</h3>
+                    <h4>Ashu — creator, editor, and learner</h4>
+                    <p>I work across video editing, 2D animation, and web development.</p>
+                    <ul class="skill-list">
+                        <li>Premiere Pro &amp; After Effects</li>
+                        <li>2D animation</li>
+                        <li>Storytime animation</li>
+                        <li>HTML, CSS &amp; JavaScript</li>
+                    </ul>
+                    <div class="education">
+                        <h3>Education</h3>
+                        <p><strong>Bachelor of Science in Mathematics</strong></p>
+                        <p>Mahatma Jyotiba Phule Rohilkhand University, Bareilly<br>2025–2028</p>
+                    </div>
+                    <h3>Interests</h3>
+                    <ul class="interest-list">
+                        <li>Music</li>
+                        <li>Digital art</li>
+                        <li>3D modeling</li>
+                        <li>Game development</li>
+                        <li>Web Development</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-card" id="projects" aria-labelledby="projects-title">
+            <div class="section-heading">
+                <h2 id="projects-title">Projects</h2>
+                
+            </div>
             <div class="project-tabs" role="group" aria-label="Project categories">
-                <button type="button" class="project-tab" data-project="video" aria-pressed="true">Video Editing / Motion Graphics</button>
-                <button type="button" class="project-tab" data-project="art" aria-pressed="false">Art &amp; Animation</button>
-                <button type="button" class="project-tab" data-project="game" aria-pressed="false">Game Development</button>
-                <button type="button" class="project-tab" data-project="web" aria-pressed="false">Web Development</button>
+                <button type="button" class="project-tab" data-project="video" aria-pressed="true">Video editing</button>
+                <button type="button" class="project-tab" data-project="art" aria-pressed="false">Art &amp; animation</button>
+                <button type="button" class="project-tab" data-project="game" aria-pressed="false">Game development</button>
+                <button type="button" class="project-tab" data-project="web" aria-pressed="false">Web development</button>
             </div>
 
             <div class="project-panel" data-project-panel="video">
-                <h3>Video Editing / Motion Graphics</h3>
-                <div style="width: 100%; max-width: 640px; aspect-ratio: 16 / 9;">
+                <h3>Video editing / motion graphics</h3>
+                <div class="video-wrap">
                     <iframe
                         src="https://www.youtube.com/embed/ftJ4jFQCUyg"
                         title="Ashu's video edit on YouTube"
-                        style="width: 100%; height: 100%; border: 0;"
                         referrerpolicy="strict-origin-when-cross-origin"
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                         allowfullscreen
@@ -86,54 +109,67 @@
                 <p><a href="https://youtu.be/ftJ4jFQCUyg" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
             </div>
             <div class="project-panel" data-project-panel="art" hidden>
-                <h3>Art &amp; Animation</h3>
-                <p>Coming soon...</p>
+                <h3>Art &amp; animation</h3>
+                <p>Animation and illustration related projects are coming soon........</p>
             </div>
             <div class="project-panel" data-project-panel="game" hidden>
-                <h3>Game Development</h3>
-                <p>Coming soon...</p>
+                <h3>Game development</h3>
+                <p>Will upload when complete.</p>
             </div>
             <div class="project-panel" data-project-panel="web" hidden>
-                <h3>Web Development</h3>
-                <p>This website was built with HTML, CSS, and JavaScript.</p>
+                <h3>Web development</h3>
+                <p>This Website..........</p>
             </div>
         </section>
 
-        <section id="social">
-            <h2>Social</h2>
-            <h3>YouTube: <a href="https://www.youtube.com/@Voyageashu" target="_blank" rel="noopener noreferrer">Ashu Voyage</a></h3>
-            <h3>Instagram: <a href="https://www.instagram.com/voyageash/" target="_blank" rel="noopener noreferrer">@voyageash</a></h3>
-            <h3>Twitter: <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer">@voyageash</a></h3>
-            <h3>LinkedIn: <a href="https://www.linkedin.com/in//" target="_blank" rel="noopener noreferrer">Ashu's LinkedIn</a></h3>
-            <h3>For Editing &amp; Motion Graphics</h3>
-            <p>Instagram: <a href="https://www.instagram.com/whyaadii__/" target="_blank" rel="noopener noreferrer">@whyaadii</a></p>
+        <section class="content-card" id="social" aria-labelledby="social-title">
+            <div class="section-heading">
+                <h2 id="social-title">Links</h2>
+                
+            </div>
+            <div class="social-grid">
+                <a class="social-link" href="https://www.youtube.com/@Voyageashu" target="_blank" rel="noopener noreferrer"><span>YouTube</span><strong>Ashu Voyage</strong></a>
+                <a class="social-link" href="https://www.instagram.com/voyageash/" target="_blank" rel="noopener noreferrer"><span>Instagram</span><strong>@voyageash</strong></a>
+                <a class="social-link" href="https://twitter.com/voyageash" target="_blank" rel="noopener noreferrer"><span>Twitter</span><strong>@voyageash</strong></a>
+                <a class="social-link" href="https://www.linkedin.com/in/voyageash/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>Ashu's profile</strong></a>
+                <a class="social-link" href="https://www.instagram.com/whyaadii/" target="_blank" rel="noopener noreferrer"><span>Editing Instagram</span><strong>@whyaadii</strong></a>
+            </div>
         </section>
 
-        <section id="faqs">
-            <h2>FAQs</h2>
-            <details>
-                <summary>Which software do you use?</summary>
-                <p>I use Premiere Pro and After Effects for editing, and Blender and Unity for learning and projects.</p>
-            </details>
-            <details>
-                <summary>What are my upcoming plans?</summary>
-                <p>Keep learning, creating, and sharing new projects.</p>
-            </details>
-            <details>
-                <summary>Am I open for commissions?</summary>
-                <p>Contact me to ask about it.</p>
-            </details>
+        <section class="content-card" id="faqs" aria-labelledby="faqs-title">
+            <div class="section-heading">
+                <h2 id="faqs-title">FAQs</h2>
+                
+            </div>
+            <div class="faq-list">
+                <details>
+                    <summary>Which software do you use?</summary>
+                    <div class="faq-answer"><p>I use Premiere Pro and After Effects for editing, and Blender and Unity for learning and projects, Krita (mostly) & Clip Studio Paint for Animation & Illustration.</p></div>
+                </details>
+                <details>
+                    <summary>What are your upcoming plans?</summary>
+                    <div class="faq-answer"><p>Learning Web & Game development, create more animation and illustration projects.</p></div>
+                </details>
+                <details>
+                    <summary>Are you open for commissions?</summary>
+                    <div class="faq-answer"><p>Yes. Contact me to ask about video editing and motion graphics work.</p></div>
+                </details>
+            </div>
         </section>
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>You can email me at <a href="">your-email@example.com</a>.</p>
+        <section class="content-card contact-card" id="contact" aria-labelledby="contact-title">
+            <div>
+                <h2 id="contact-title">Contact Me </h2>
+                <p class="contact-copy">If You have a video, animation, or website idea? Send a message and let's talk.</p>
+                <p class="contact-copy">I am open for commissions and collaborations.</p>
+            </div>
+            <a class="button" href="mailto:your-email@example.com">Contact me</a>
         </section>
     </main>
 
-    <footer>
-        <hr>
-        <p>&copy; 2023 Ashu's Webdesk. All rights reserved.</p>
+    <footer class="site-footer site-shell">
+        <p>&copy; 2026 Ashu's Webdesk.</p>
+        
     </footer>
 
     <script src="./projects.js"></script>
